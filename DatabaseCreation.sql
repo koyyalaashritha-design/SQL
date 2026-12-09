@@ -1,0 +1,2 @@
+CREATE DATABASE EmployeeManagementSystem
+use EmployeeManagementSystem
